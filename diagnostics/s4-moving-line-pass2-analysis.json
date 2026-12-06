@@ -1,0 +1,326 @@
+{
+  "source": "diagnostics/s4-moving-line-pass2.json",
+  "firmware": [
+    1,
+    4
+  ],
+  "samples": 724,
+  "duration_s": 30.0,
+  "calibration_method": "OFFLINE ONLY: per-channel 5th/95th percentiles of falling-polarity on/off response; unverified as absolute black/white standards",
+  "channels": {
+    "S1": {
+      "blue_adc_range": [
+        1691,
+        2887
+      ],
+      "estimated_black_rgb_response": [
+        2259.2,
+        2412.9,
+        1382.8
+      ],
+      "estimated_white_rgb_response": [
+        3700.0,
+        3600.0,
+        2398.0
+      ],
+      "response_spans": [
+        1440.8,
+        1187.1,
+        1015.2
+      ],
+      "estimated_black_score_range": [
+        0,
+        255
+      ],
+      "crossings": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.79,
+          "samples": 20
+        },
+        {
+          "start_s": 13.79,
+          "end_s": 14.29,
+          "samples": 13
+        },
+        {
+          "start_s": 16.07,
+          "end_s": 16.4,
+          "samples": 9
+        },
+        {
+          "start_s": 18.72,
+          "end_s": 19.05,
+          "samples": 9
+        },
+        {
+          "start_s": 20.45,
+          "end_s": 20.58,
+          "samples": 4
+        },
+        {
+          "start_s": 22.2,
+          "end_s": 22.41,
+          "samples": 6
+        },
+        {
+          "start_s": 23.95,
+          "end_s": 24.03,
+          "samples": 3
+        },
+        {
+          "start_s": 25.6,
+          "end_s": 25.84,
+          "samples": 7
+        },
+        {
+          "start_s": 27.38,
+          "end_s": 27.5,
+          "samples": 4
+        },
+        {
+          "start_s": 29.13,
+          "end_s": 29.33,
+          "samples": 6
+        }
+      ],
+      "device_active_fraction": 0.058
+    },
+    "S2": {
+      "blue_adc_range": [
+        1072,
+        2499
+      ],
+      "estimated_black_rgb_response": [
+        2547.8,
+        2650.2,
+        1732.2
+      ],
+      "estimated_white_rgb_response": [
+        3806.8,
+        3795.0,
+        3012.8
+      ],
+      "response_spans": [
+        1259.0,
+        1144.8,
+        1280.7
+      ],
+      "estimated_black_score_range": [
+        0,
+        255
+      ],
+      "crossings": [
+        {
+          "start_s": 0.17,
+          "end_s": 1.25,
+          "samples": 27
+        },
+        {
+          "start_s": 13.58,
+          "end_s": 14.08,
+          "samples": 13
+        },
+        {
+          "start_s": 16.2,
+          "end_s": 16.49,
+          "samples": 8
+        },
+        {
+          "start_s": 18.6,
+          "end_s": 18.89,
+          "samples": 8
+        },
+        {
+          "start_s": 20.54,
+          "end_s": 20.66,
+          "samples": 4
+        },
+        {
+          "start_s": 22.12,
+          "end_s": 22.29,
+          "samples": 5
+        },
+        {
+          "start_s": 23.99,
+          "end_s": 24.11,
+          "samples": 4
+        },
+        {
+          "start_s": 25.52,
+          "end_s": 25.72,
+          "samples": 6
+        },
+        {
+          "start_s": 27.46,
+          "end_s": 27.59,
+          "samples": 4
+        },
+        {
+          "start_s": 29.05,
+          "end_s": 29.21,
+          "samples": 5
+        }
+      ],
+      "device_active_fraction": 0.0
+    },
+    "S3": {
+      "blue_adc_range": [
+        1691,
+        3146
+      ],
+      "estimated_black_rgb_response": [
+        1225.0,
+        1283.0,
+        956.0
+      ],
+      "estimated_white_rgb_response": [
+        3175.8,
+        3001.8,
+        2393.0
+      ],
+      "response_spans": [
+        1950.8,
+        1718.8,
+        1437.0
+      ],
+      "estimated_black_score_range": [
+        0,
+        255
+      ],
+      "crossings": [
+        {
+          "start_s": 0.67,
+          "end_s": 1.92,
+          "samples": 31
+        },
+        {
+          "start_s": 5.95,
+          "end_s": 13.87,
+          "samples": 192
+        },
+        {
+          "start_s": 16.36,
+          "end_s": 16.82,
+          "samples": 12
+        },
+        {
+          "start_s": 18.31,
+          "end_s": 18.72,
+          "samples": 11
+        },
+        {
+          "start_s": 20.58,
+          "end_s": 20.79,
+          "samples": 6
+        },
+        {
+          "start_s": 22.0,
+          "end_s": 22.2,
+          "samples": 6
+        },
+        {
+          "start_s": 24.07,
+          "end_s": 24.23,
+          "samples": 5
+        },
+        {
+          "start_s": 25.4,
+          "end_s": 25.6,
+          "samples": 6
+        },
+        {
+          "start_s": 27.5,
+          "end_s": 27.67,
+          "samples": 5
+        },
+        {
+          "start_s": 28.88,
+          "end_s": 29.13,
+          "samples": 7
+        }
+      ],
+      "device_active_fraction": 0.405
+    },
+    "S4": {
+      "blue_adc_range": [
+        1972,
+        3276
+      ],
+      "estimated_black_rgb_response": [
+        968.2,
+        1071.7,
+        948.0
+      ],
+      "estimated_white_rgb_response": [
+        2546.0,
+        2392.0,
+        2119.0
+      ],
+      "response_spans": [
+        1577.8,
+        1320.3,
+        1171.0
+      ],
+      "estimated_black_score_range": [
+        0,
+        255
+      ],
+      "crossings": [
+        {
+          "start_s": 1.29,
+          "end_s": 2.33,
+          "samples": 26
+        },
+        {
+          "start_s": 5.37,
+          "end_s": 13.54,
+          "samples": 198
+        },
+        {
+          "start_s": 16.57,
+          "end_s": 17.1,
+          "samples": 14
+        },
+        {
+          "start_s": 18.06,
+          "end_s": 18.55,
+          "samples": 13
+        },
+        {
+          "start_s": 20.7,
+          "end_s": 20.91,
+          "samples": 6
+        },
+        {
+          "start_s": 21.91,
+          "end_s": 22.08,
+          "samples": 5
+        },
+        {
+          "start_s": 24.15,
+          "end_s": 24.32,
+          "samples": 5
+        },
+        {
+          "start_s": 25.27,
+          "end_s": 25.48,
+          "samples": 6
+        },
+        {
+          "start_s": 27.63,
+          "end_s": 27.8,
+          "samples": 5
+        },
+        {
+          "start_s": 28.76,
+          "end_s": 29.0,
+          "samples": 7
+        }
+      ],
+      "device_active_fraction": 0.564
+    }
+  },
+  "settings_restored": true,
+  "calibration_preserved": true
+}

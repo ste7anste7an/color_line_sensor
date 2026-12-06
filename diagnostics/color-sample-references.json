@@ -1,0 +1,59 @@
+{
+  "note": "Offline estimates from user-confirmed red and light-orange samples; NOT written to sensor. Only valid with the accompanying RGB calibration.",
+  "rgb_calibration": [
+    1694,
+    1932,
+    989,
+    1893,
+    2096,
+    1256,
+    702,
+    882,
+    608,
+    650,
+    826,
+    723,
+    3638,
+    3525,
+    2346,
+    3802,
+    3786,
+    2951,
+    3149,
+    2958,
+    2361,
+    2522,
+    2363,
+    2095
+  ],
+  "profiles": {
+    "9": [
+      255,
+      38,
+      0,
+      255,
+      28,
+      0,
+      255,
+      24,
+      0,
+      255,
+      24,
+      0
+    ],
+    "3": [
+      255,
+      0,
+      0,
+      255,
+      0,
+      0,
+      255,
+      0,
+      0,
+      255,
+      0,
+      0
+    ]
+  }
+}
